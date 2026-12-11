@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jap Ja Mun Pan's engineering portfolio and personal scrapbook.">
+  <title>Ah-Pan. · Jap Ja Mun Pan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav aria-label="Main">
+      <a href="#home">home</a><a href="#about">about</a>
+      <a href="assets/jap-ja-mun-pan-resume.pdf" target="_blank" rel="noopener" aria-label="Résumé PDF, opens in a new tab">resume</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div id="home" data-page>
+      <section class="hero" aria-labelledby="home-title">
+        <div class="scrapbook">
+          <div class="balloons" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="portrait" data-photo="portrait"></div>
+          <div class="hero-copy">
+            <h1 id="home-title" tabindex="-1">Ah-Pan.</h1>
+            <p class="name">Jap Ja Mun Pan</p>
+            <p><strong>Builder. Philomath.</strong></p>
+            <p class="motto">A curious mind with a love for creating, learning and exploring.</p>
+          </div>
+          <button type="button" id="music-toggle" class="music-toggle" aria-pressed="false" aria-label="Synthesized background piano">♪ Sound</button>
+          <div class="scrapbook-links">
+            <a class="polaroid tile-1" href="#engineering"><span class="tile-photo"><img src="assets/eco-bench.jpg" alt="" loading="lazy" decoding="async"></span><span>Projects →</span></a>
+            <a class="polaroid tile-2" href="#chess"><span class="tile-photo" data-photo="tile-chess"></span><span>Chess →</span></a>
+            <a class="polaroid tile-3" href="#piano"><span class="tile-photo" data-photo="tile-piano"></span><span>Piano →</span></a>
+            <a class="polaroid tile-4" href="#endurance"><span class="tile-photo" data-photo="tile-endurance"></span><span>Swimming / Triathlon →</span></a>
+            <a class="polaroid tile-5" href="#roots"><span class="tile-photo" data-photo="tile-roots"></span><span>Kachin / Myanmar →</span></a>
+            <a class="polaroid tile-6" href="#vlog"><span class="tile-photo" data-photo="tile-vlog"></span><span>Vlog →</span></a>
+            <a class="polaroid tile-7" href="#museum"><span class="tile-photo" data-photo="tile-museum"></span><span>Museum of Mind →</span></a>
+            <a class="polaroid tile-8" href="#about"><span class="tile-photo" data-photo="tile-about"></span><span>About Me →</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="highlights" aria-labelledby="highlights-title">
+        <h2 id="highlights-title">highlights</h2>
+        <p>A few things I've built, tested and learned from.</p>
+        <div class="carousel" aria-roledescription="carousel" aria-label="Project highlights">
+          <button class="carousel-prev" type="button" aria-label="Previous project">‹</button>
+          <div class="carousel-track">
+            <a class="project-card" href="#eco"><img src="assets/eco-bench.jpg" alt="PIC18 and LCD on the Campus Eco Charge test bench" loading="lazy" decoding="async"><strong>Campus Eco Charge</strong><span>Solar charging and embedded monitoring</span></a>
+            <a class="project-card" href="#gantry"><img src="assets/uga-gantry.jpg" alt="Fabricated gantry mounted on the research robot" loading="lazy" decoding="async"><strong>UGA gantry research</strong><span>Mechanical design and prototype development</span></a>
+            <a class="project-card" href="#embedded"><img src="assets/eco-board.jpg" alt="PIC18 board from the Campus Eco Charge project" loading="lazy" decoding="async"><strong>Embedded systems</strong><span>Microcontroller experiments and hardware</span></a>
+          </div>
+          <button class="carousel-next" type="button" aria-label="Next project">›</button>
+          <div class="carousel-dots" aria-label="Select featured project">
+            <button type="button" data-slide="0" aria-label="Feature Campus Eco Charge" aria-current="true"></button>
+            <button type="button" data-slide="1" aria-label="Feature UGA gantry research" aria-current="false"></button>
+            <button type="button" data-slide="2" aria-label="Feature Embedded systems" aria-current="false"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="narrow news" aria-labelledby="news-title">
+        <h2 id="news-title">news &amp; little updates</h2>
+        <details open><summary>December 2026</summary><p>Campus Eco Charge prototype testing and project documentation.</p></details>
+        <details><summary>November 2026</summary><p>Continued hardware development and wrapped up my market research internship.</p></details>
+        <details><summary>August 2026</summary><p>Product engineering at Todd AgriScience and market research at Leland.</p></details>
+        <details><summary>May 2026</summary><p>Started undergraduate research at the University of Georgia.</p></details>
+      </section>
+
+      <a class="food-teaser feature" href="#food">
+        <div><h2>A taste of home →</h2><p>The flavors, culture and little things that remind me of Myanmar. Explore traditional dishes, snacks and tea shop memories.</p></div>
+        <div class="food-preview" data-photo="food-01"></div>
+      </a>
+      <section class="museum-teaser feature" aria-labelledby="museum-teaser-title">
+        <div><h2 id="museum-teaser-title">Museum of Mind</h2><p>Art, music, memories and thoughts.</p><a href="#museum">Enter my world →</a></div>
+        <div class="museum-prints" aria-hidden="true"><span data-photo="museum-01"></span><span data-photo="museum-02"></span><span data-photo="museum-03"></span><span data-photo="museum-04"></span></div>
+      </section>
+    </div>
+
+    <section class="page paper" id="about" data-page aria-labelledby="about-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="about-title" tabindex="-1">my story</h1>
+      <p class="lead">Rooted in Kachin, curious about the world.</p>
+      <ol class="timeline">
+        <li><h2>2021–2022 · Teaching and translating</h2><p>I taught piano independently and volunteered as a translator for Light of the World Club in 2021.</p></li>
+        <li><h2>2023 · Exploring Southeast Asia</h2><p>I traveled to Chiang Mai, Bangkok and Ho Chi Minh City.</p></li>
+        <li><h2>2025–2026 · Learning through work</h2><p>I worked as an audiovisual technician and an urban farmer before joining the University of Georgia for undergraduate research in May 2026. That August, I started product engineering work at Todd AgriScience and a market research internship at Leland.</p></li>
+        <li><h2>Beyond engineering</h2><p>I play <a href="#piano">piano</a> and <a href="#chess">chess</a>, enjoy <a href="#endurance">swimming</a> and keep a scrapbook of the things I want to remember in my <a href="#museum">Museum of Mind</a>.</p></li>
+      </ol>
+    </section>
+    <section class="page paper" id="engineering" data-page aria-labelledby="engineering-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="engineering-title" tabindex="-1">Things I build</h1>
+      <p class="lead">Campus Eco Charge, UGA gantry research and embedded systems.</p>
+      <div class="detail-grid">
+        <a class="project-card" href="#eco"><img src="assets/eco-bench.jpg" alt="PIC18 and LCD on the Campus Eco Charge test bench" loading="lazy" decoding="async"><strong>Campus Eco Charge</strong><span>Solar charging and embedded monitoring</span></a>
+        <a class="project-card" href="#gantry"><img src="assets/uga-gantry.jpg" alt="Fabricated gantry mounted on the research robot" loading="lazy" decoding="async"><strong>UGA gantry research</strong><span>Mechanical design and prototype development</span></a>
+        <a class="project-card" href="#embedded"><img src="assets/eco-board.jpg" alt="PIC18 board from the Campus Eco Charge project" loading="lazy" decoding="async"><strong>Embedded systems</strong><span>Microcontroller experiments and hardware</span></a>
+      </div>
+    </section>
+    <section class="page paper" id="eco" data-page aria-labelledby="eco-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="eco-title" tabindex="-1">Campus Eco Charge</h1>
+      <p class="lead">Solar charging and embedded monitoring.</p>
+      <div class="project-story">
+        <img src="assets/eco-bench.jpg" alt="PIC18 microcontroller and LCD displaying Campus Eco Charge" loading="lazy" decoding="async">
+        <div><h2>How much power is actually left?</h2><p>Growing up in Myanmar shaped how I think about electricity. On this project I worked on system design, component selection, electrical calculations and bench tests. My teammate Joshua Novotny leads PCB design and layout.</p><p>PC-to-controller communication and PIC18 LCD output were tested separately. Full integration and outdoor testing were listed as next steps in the project portfolio.</p><p><a href="#embedded">Inspect the PIC18 board →</a></p></div>
+      </div>
+    </section>
+    <section class="page paper" id="gantry" data-page aria-labelledby="gantry-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="gantry-title" tabindex="-1">From CAD to a moving gantry</h1>
+      <p class="lead">Mechanical design and prototype development.</p>
+      <div class="project-story">
+        <img src="assets/uga-gantry.jpg" alt="Actual UGA gantry assembly on the mobile research platform" loading="lazy" decoding="async">
+        <div><h2>UGA gantry research</h2><p>I designed the Cartesian gantry, worked on fabrication with the machine shop, integrated the rails and mounting interfaces, and developed basic stepper motor control. My scope was the positioning subsystem.</p><p>Mega 2560 · DM556T drivers · NEMA 23 motors</p></div>
+      </div>
+      <details><summary>View the original CAD rendering</summary><img src="assets/uga-cad.jpg" alt="Original CAD rendering of the gantry on the mobile platform" loading="lazy" decoding="async"></details>
+      <p class="asset-status">The rotatable gantry assembly needs the original model export.</p>
+    </section>
+    <section class="page paper" id="embedded" data-page aria-labelledby="embedded-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="embedded-title" tabindex="-1">Embedded systems</h1>
+      <p class="lead">Microcontroller experiments and hardware.</p>
+      <p>The PIC18 bench setup was used to test LCD text output for Campus Eco Charge.</p>
+      <div class="model" id="pcb-viewer">
+        <img src="assets/eco-board.jpg" alt="PIC18 board design from the project portfolio">
+        <canvas width="880" height="550" aria-label="Rotatable PIC18 board geometry" tabindex="0" hidden></canvas>
+        <div class="model-controls" hidden>
+          <button type="button" data-model-action="left">← Rotate</button><button type="button" data-model-action="right">Rotate →</button><button type="button" data-model-action="in">Zoom in</button><button type="button" data-model-action="out">Zoom out</button><button type="button" data-model-action="reset">Reset</button>
+        </div>
+        <button type="button" id="open-model">Load PCB geometry</button>
+        <p data-model-status aria-live="polite">PCB layout from the project portfolio.</p>
+      </div>
+    </section>
+    <section class="page paper" id="food" data-page aria-labelledby="food-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="food-title" tabindex="-1">A taste of home</h1>
+      <p class="lead">Myanmar food, street snacks and tea shop memories.</p>
+      <p class="asset-status">The original food photographs are pending.</p>
+      <div class="food-grid">
+        <figure><div class="food-photo" data-photo="food-01"></div><figcaption><strong>Tohu Nway</strong><br>Warm Shan tofu noodles</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-02"></div><figcaption><strong>Shan Khauk Swe</strong><br>Shan noodles</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-03"></div><figcaption><strong>Mohinga</strong><br>Fish noodle soup</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-04"></div><figcaption><strong>A Kyaw Sone</strong><br>Assorted fritters</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-05"></div><figcaption><strong>Myanmar Mont</strong><br>Traditional sweets</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-06"></div><figcaption><strong>Htamin Waing</strong><br>Rice and curry meal</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-07"></div><figcaption><strong>Laphet Yay &amp; E Kya Kway</strong><br>Milk tea and fried dough</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-08"></div><figcaption><strong>Mont Pyit Thalet</strong><br>Rice pancakes · identification pending</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-09"></div><figcaption><strong>Mont Pyar Thalet</strong><br>Honeycomb rice pancakes</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-10"></div><figcaption><strong>Mont Lone Yay Paw</strong><br>Rice balls · identification pending</figcaption></figure>
+        <figure><div class="food-photo" data-photo="food-11"></div><figcaption><strong>Shwe Yin Aye</strong><br>Coconut jelly dessert</figcaption></figure>
+      </div>
+    </section>
+    <section class="page paper" id="museum" data-page aria-labelledby="museum-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="museum-title" tabindex="-1">Museum of Mind</h1>
+      <p class="lead">Art, visual memories, music and a personal journal.</p>
+      <div class="museum-index">
+        <a href="#piano"><strong>Music</strong><span>Play piano and practice jazz and blues.</span></a>
+        <a href="#food"><strong>Memories</strong><span>Explore the flavors I associate with home.</span></a>
+        <a href="#blog"><strong>Journal</strong><span>Read my notes and reflections.</span></a>
+      </div>
+    </section>
+    <section class="page paper" id="piano" data-page aria-labelledby="piano-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="piano-title" tabindex="-1">A little music</h1>
+      <p class="lead">An interactive piano for learning jazz and blues.</p>
+      <p id="piano-help">Tap the keys or play the letters shown. The lessons light up the notes on this keyboard.</p>
+      <div id="keyboard" class="keyboard" role="group" aria-label="Piano keyboard" aria-describedby="piano-help"></div>
+      <p id="piano-status" role="status"></p>
+      <div class="lesson-toolbar">
+        <p id="exercise-status" role="status">Choose a chord or an exercise to hear it.</p>
+        <button type="button" id="stop-exercise" disabled>Stop playback</button>
+      </div>
+      <div class="lesson-grid">
+        <section class="piano-lesson" aria-labelledby="jazz-title">
+          <h2 id="jazz-title">Jazz · Follow the ii–V–I</h2>
+          <p>Start in C major. The numbers name the chord roots in the C major scale. D is the 2nd note, G is the 5th, and C is the 1st.</p>
+          <ol class="chord-progression" data-progression="jazz" aria-label="Chords in the C major ii–V–I">
+            <li><button type="button" class="chord-step" data-exercise="Dm7"><span class="chord-degree">ii · prepares</span><strong>Dm7</strong></button></li>
+            <li><button type="button" class="chord-step" data-exercise="G7"><span class="chord-degree">V · builds tension</span><strong>G7</strong></button></li>
+            <li><button type="button" class="chord-step" data-exercise="Cmaj7"><span class="chord-degree">I · resolves</span><strong>Cmaj7</strong></button></li>
+          </ol>
+          <div class="lesson-buttons">
+            <button type="button" data-exercise="jazz">Play ii–V–I in C</button>
+          </div>
+          <p>Tap one card and copy the four highlighted keys on the piano above. The little keyboards show one way to arrange the notes. The audio adds the chord root below them so you can hear the bass move from D to G to C.</p>
+
+          <h3>See how two notes move</h3>
+          <p>Take just the third and seventh from each chord. These are its guide tones. Follow each row from left to right.</p>
+          <table class="voice-paths" aria-label="Guide-tone movement across Dm7, G7, and Cmaj7">
+            <thead><tr><th scope="col">Part</th><th scope="col" data-voice-chord="Dm7">Dm7</th><th scope="col" data-voice-chord="G7">G7</th><th scope="col" data-voice-chord="Cmaj7">Cmaj7</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Upper</th><td data-voice-chord="Dm7">C</td><td data-voice-chord="G7">B<span>↓ half step</span></td><td data-voice-chord="Cmaj7">B<span>holds</span></td></tr>
+              <tr><th scope="row">Lower</th><td data-voice-chord="Dm7">F</td><td data-voice-chord="G7">F<span>holds</span></td><td data-voice-chord="Cmaj7">E<span>↓ half step</span></td></tr>
+            </tbody>
+          </table>
+          <div class="lesson-buttons">
+            <button type="button" data-exercise="guide">Play just the guide tones</button>
+          </div>
+          <p>Try it with two fingers. First move C down to B while holding F. Then move F down to E while holding B.</p>
+
+          <details class="transpose-lesson">
+            <summary>See the difference between Cmaj7, C7, and Cm7</summary>
+            <p>Keep C and G on every chord. To go from Cmaj7 to C7, move B down to B♭. To go from C7 to Cm7, move E down to E♭. Hear what one changed note does to the sound.</p>
+            <ol class="chord-progression" data-progression="compare" aria-label="Compare three C seventh-chord qualities">
+              <li><button type="button" class="chord-step" data-exercise="Cmaj7"><span class="chord-degree">Major seventh</span><strong>Cmaj7</strong></button></li>
+              <li><button type="button" class="chord-step" data-exercise="C7"><span class="chord-degree">Dominant seventh</span><strong>C7</strong></button></li>
+              <li><button type="button" class="chord-step" data-exercise="Cm7"><span class="chord-degree">Minor seventh</span><strong>Cm7</strong></button></li>
+            </ol>
+            <div class="lesson-buttons">
+              <button type="button" data-exercise="compare">Hear all three C chords</button>
+            </div>
+          </details>
+          <details class="transpose-lesson">
+            <summary>Try the same progression in F major</summary>
+            <p>The pattern is still 2 → 5 → 1. In F major those roots are G → C → F, so the chord names change.</p>
+            <ol class="chord-progression" data-progression="jazz-f" aria-label="Chords in the F major ii–V–I">
+              <li><button type="button" class="chord-step" data-exercise="Gm7"><span class="chord-degree">ii · prepares</span><strong>Gm7</strong></button></li>
+              <li><button type="button" class="chord-step" data-exercise="C7"><span class="chord-degree">V · builds tension</span><strong>C7</strong></button></li>
+              <li><button type="button" class="chord-step" data-exercise="Fmaj7"><span class="chord-degree">I · resolves</span><strong>Fmaj7</strong></button></li>
+            </ol>
+            <div class="lesson-buttons">
+              <button type="button" data-exercise="jazz-f">Play ii–V–I in F</button>
+            </div>
+          </details>
+        </section>
+
+        <section class="piano-lesson" aria-labelledby="blues-title">
+          <h2 id="blues-title">Blues · Follow the 12 bars</h2>
+          <p>Each box is a bar of four beats. Tap a box to hear its chord. During playback, the four dots count the beats. Follow the highlighted bar from left to right, then move down to the next row.</p>
+          <ol class="blues-grid" aria-label="Twelve bars of blues in C">
+            <li>C7</li><li>C7</li><li>C7</li><li>C7</li>
+            <li>F7</li><li>F7</li><li>C7</li><li>C7</li>
+            <li>G7</li><li>F7</li><li>C7</li><li>G7</li>
+          </ol>
+          <div class="lesson-buttons">
+            <button type="button" data-exercise="blues">Play backing · 100 BPM</button>
+          </div>
+          <p><strong>C7 is home.</strong> Watch for F7 at bar 5, then G7 at bar 9. The G7 in bar 12 leads back to C7 if you repeat the blues.</p>
+
+          <h3>Build a short blues phrase</h3>
+          <p>Start with the notes below. Hear how G♭ passes between F and G.</p>
+          <div class="blues-scale" aria-label="Notes of the C minor blues scale">
+            <span>C</span><span>E♭</span><span>F</span><span class="blue-note">G♭</span><span>G</span><span>B♭</span><span>C</span>
+          </div>
+          <div class="lesson-buttons">
+            <button type="button" data-exercise="scale">Hear the scale</button>
+            <button type="button" data-exercise="riff">Hear a short riff</button>
+          </div>
+          <p>Copy the riff, then play C–E♭–G as the backing starts. Rest for a beat and answer with G–F–C. Keep the pulse steady as the chords change.</p>
+        </section>
+      </div>
+    </section>
+    <section class="page paper" id="chess" data-page aria-labelledby="chess-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="chess-title" tabindex="-1">A game of possibilities</h1>
+      
+      <p>I enjoy chess and the way a single move can change the board.</p>
+      <h2>Find mate in one</h2><p>White to move. Select the queen, then its destination.</p>
+      <div class="chess-board" id="chess-board" role="group" aria-label="Chess puzzle board"></div>
+      <p id="chess-status" role="status"></p><button type="button" id="reset-chess">Reset puzzle</button>
+    </section>
+    <section class="page paper" id="endurance" data-page aria-labelledby="endurance-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="endurance-title" tabindex="-1">Keep moving</h1>
+      
+      <p>Swimming is one of my interests, and I'm curious about Ironman triathlon.</p>
+    </section>
+    <section class="page paper" id="roots" data-page aria-labelledby="roots-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="roots-title" tabindex="-1">Rooted in Kachin</h1>
+      
+      <p>I'm Kachin, from Myanmar, and currently live in Nashville. <a href="#food">A taste of home</a> collects dishes and tea shop memories that remind me of Myanmar.</p>
+    </section>
+    <section class="page paper" id="vlog" data-page aria-labelledby="vlog-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="vlog-title" tabindex="-1">Life in the States</h1>
+      <p class="lead">Weekend videos and life in the United States.</p>
+      <article class="vlog-post" aria-labelledby="featured-vlog">
+        <h2 id="featured-vlog">A Saturday in the States</h2>
+        <p>Myanmar Engineering Student Vlog</p>
+        <a class="vlog-watch" href="https://www.youtube.com/watch?v=BsAzwKpQrLs" aria-label="Watch A Saturday in the States on YouTube">
+          <img class="vlog-video" src="https://i.ytimg.com/vi/BsAzwKpQrLs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCKaU-NYGGODqBCDgqAE=&amp;rs=AOn4CLAQwGypeoiUEQD6r7kfKhRNfT9nEA" alt="" width="720" height="405" loading="lazy">
+          <span>Watch on YouTube →</span>
+        </a>
+      </article>
+      <nav class="vlog-links" aria-label="Vlog social links">
+        <a href="https://www.youtube.com/@jm_jap">YouTube · @jm_jap</a>
+        <a href="https://www.instagram.com/by.ahpanj/">Instagram · @by.ahpanj</a>
+      </nav>
+    </section>
+    <section class="page paper" id="blog" data-page aria-labelledby="blog-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="blog-title" tabindex="-1">notes from a curious mind</h1>
+      <p class="lead">Project lessons, ideas and personal reflections.</p>
+      <div class="news">
+        <details><summary>December 2026</summary><p>Campus Eco Charge prototype testing and project documentation.</p></details>
+        <details><summary>November 2026</summary><p>Continued hardware development and wrapped up my market research internship.</p></details>
+        <details><summary>August 2026</summary><p>Product engineering at Todd AgriScience and market research at Leland.</p></details>
+        <details><summary>May 2026</summary><p>Started undergraduate research at the University of Georgia.</p></details>
+      </div>
+    </section>
+    <section class="page paper" id="contact" data-page aria-labelledby="contact-title">
+      <a class="back" href="#home">← home</a>
+      <h1 id="contact-title" tabindex="-1">contact</h1>
+      <p class="lead">Engineering, research and creative collaborations.</p>
+      <ul class="contact-links"><li><a href="mailto:jpan2@trevecca.edu">Email</a></li><li><a href="https://github.com/Moonaround">GitHub</a></li></ul>
+    </section>
+  </main>
+  <nav class="category-nav" aria-label="Categories">
+    <a href="#engineering">engineering</a><a href="#vlog">vlog</a><a href="#museum">art &amp; music</a><a href="#blog">blog</a>
+  </nav>
+</body>
+</html>
